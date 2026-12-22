@@ -62,3 +62,4 @@ Set a spend alert on day one, before the first deploy. It is a two minute habit 
 Cerebrium is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour and pricing can change between releases, so check current documentation.
 
 <!-- m:14c12615f6 -->
+
